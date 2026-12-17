@@ -16,10 +16,10 @@
 
     // Gambar Natal
     images: [
-      "/assets/christmas/santa.png",
-      "/assets/christmas/tree.png",
-      "/assets/christmas/gift.png",
-      "/assets/christmas/gift2.png"
+      "https://raw.githubusercontent.com/adutkiduls/cloaking/refs/heads/main/santa.png",
+      "https://raw.githubusercontent.com/adutkiduls/cloaking/refs/heads/main/tree.png",
+      "https://raw.githubusercontent.com/adutkiduls/cloaking/refs/heads/main/gift.png",
+      "https://raw.githubusercontent.com/adutkiduls/cloaking/refs/heads/main/gift2.png"
     ],
 
     image: "",
